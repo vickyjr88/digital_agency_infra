@@ -1,0 +1,56 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.auto.tfvars
+
+# Sensitive files - SSH Keys
+*.pem
+*.key
+*.ppk
+
+# Sensitive files - Credentials
+*_accessKeys.csv
+*.csv
+credentials.json
+service_account.json
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Terraform variable files with secrets
+secrets.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash log files
+crash.log
+crash.*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
